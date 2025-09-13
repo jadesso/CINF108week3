@@ -1,0 +1,57 @@
+def rectangle_area(length, width):
+    """Calculate the area of a rectangle given its length and width."""
+    return length * width
+print(rectangle_area(5, 3))  
+
+
+def greet(name, age):
+    """Return a greeting message."""
+    return f"Hello, {name}! You are {age} years old."
+print(greet("Alice", 30))  
+
+def even_or_odd(number):
+    """Determine if a number is even or odd."""
+    return "Even" if number % 2 == 0 else "Odd"
+print ("7 is", even_or_odd(7))
+
+def find_max_min(numbers):
+    """Return the maximum and minimum values from a list of numbers."""
+    return max(numbers), min(numbers)
+numbers = [3, 1, 4, 1, 5, 9, 2, 6, 5]
+print("Max and Min:", find_max_min(numbers))
+
+def is_palindrome(s):
+    """Check if a string is a palindrome."""
+    s = s.lower().replace(" ", "")
+    return s == s[::-1]
+print( "'Racecar' is a palindrome:", is_palindrome("Racecar") )
+
+def compound_interest(principal, rate, time):
+    """Calculate compound interest."""
+    return principal * (1 + rate) ** time
+print("Compound Interest:", compound_interest(1000, 0.05, 10))
+
+def convert_days(days):
+    """Convert days into years, weeks, and days."""
+    years = days // 365
+    weeks = (days % 365) // 7
+    remaining_days = days % 7
+    return years, weeks, remaining_days
+print("365 days is:", convert_days(365))
+
+def sum_positive_numbers(numbers):
+    """Sum only the positive numbers from a list."""
+    return sum(num for num in numbers if num > 0)
+print("Sum of positive numbers:", sum_positive_numbers([-1, 2, -3, 4, 5]))
+
+def word_count(s):
+    """Count the number of words in a string."""
+    return len(s.split())
+print("Word count:", word_count("Hello world! This is a test."))
+
+def swap(a, b):
+    """Swap two variables."""
+    return b, a
+x, y = 5, 10
+x, y = swap(x, y)
+print("Swapped values:", x, y)
